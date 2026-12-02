@@ -1,0 +1,1696 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-02T18:20:12.745808+00:00",
+  "record_count": 65,
+  "profiles": [
+    {
+      "slug": "google-abusiveexperiencereport",
+      "name": "Abusive Experience Report API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "sites",
+        "violatingsites"
+      ],
+      "documentation_url": "https://developers.google.com/abusive-experience-report/",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-11-30",
+      "tags": []
+    },
+    {
+      "slug": "google-acceleratedmobilepageurl",
+      "name": "Accelerated Mobile Pages (AMP) URL API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "ampurls"
+      ],
+      "documentation_url": "https://developers.google.com/amp/cache/",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-01",
+      "tags": []
+    },
+    {
+      "slug": "google-adexperiencereport",
+      "name": "Ad Experience Report API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "sites",
+        "violatingsites"
+      ],
+      "documentation_url": "https://developers.google.com/ad-experience-report/",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-01",
+      "tags": []
+    },
+    {
+      "slug": "google-addressvalidation",
+      "name": "Address Validation API",
+      "provider": "Google",
+      "category": "Geospatial services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "v1"
+      ],
+      "documentation_url": "https://developers.google.com/maps/documentation/addressvalidation",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-01",
+      "tags": []
+    },
+    {
+      "slug": "alphafold-db-structure-predictions",
+      "name": "AlphaFold Protein Structure Database (AlphaFold DB) API",
+      "provider": "Google DeepMind and EMBL-EBI",
+      "category": "Structural biology",
+      "summary": "Looks up precomputed structure predictions for proteins by accession.",
+      "connected_sources": [
+        "AlphaFold DB predictions linked to UniProt accessions"
+      ],
+      "available_data": [
+        "Structure file links, model metadata and confidence information"
+      ],
+      "documentation_url": "https://www.ebi.ac.uk/training/online/courses/alphafold/accessing-and-predicting-protein-structures-with-alphafold/accessing-predicted-protein-structures-in-the-alphafold-database/whats-the-best-way-to-access-the-database/",
+      "terms_url": "https://alphafold.ebi.ac.uk/assets/License-Disclaimer.pdf",
+      "authentication": "Public lookup with no key documented",
+      "pricing": "Public lookup is documented. Separate API service pricing is unverified.",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "allowed",
+      "commercial_use_notes": "Allowed under CC BY 4.0 with attribution for covered predictions.",
+      "redistribution": "allowed",
+      "redistribution_notes": "Allowed under CC BY 4.0 with attribution for covered predictions.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "arduino-cloud",
+      "name": "Arduino Cloud REST API",
+      "provider": "Arduino",
+      "category": "IoT device management",
+      "summary": "Provision IoT resources and retrieve historical device properties through the cloud management API.",
+      "connected_sources": [
+        "Arduino Cloud account, enrolled Arduino or compatible devices and configured Things"
+      ],
+      "available_data": [
+        "Devices, Things, properties, time series, dashboards and triggers"
+      ],
+      "documentation_url": "https://docs.arduino.cc/cloud-api/",
+      "terms_url": null,
+      "authentication": "OAuth 2.0 client credentials exchanged for a bearer token.",
+      "pricing": "Free and paid Arduino Cloud plans; API credential entitlement and limits are plan-dependent.",
+      "pricing_model": "freemium",
+      "pricing_url": "https://cloud.arduino.cc/plans",
+      "commercial_use": "unverified",
+      "commercial_use_notes": "API plan commercial rights are unverified. Check the applicable Arduino Cloud terms and account plan.",
+      "redistribution": "unverified",
+      "redistribution_notes": "Unverified for API-response redistribution. Assess rights in telemetry and any third-party material separately.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "art-institute-of-chicago-collections",
+      "name": "Art Institute of Chicago API",
+      "provider": "Art Institute of Chicago",
+      "category": "Museum collections",
+      "summary": "Explore the museum collection and program records and locate compatible IIIF imagery.",
+      "connected_sources": [
+        "Museum collections management, publishing systems and digital image assets"
+      ],
+      "available_data": [
+        "Artworks, artists, exhibitions, publications, public-domain flags and image identifiers"
+      ],
+      "documentation_url": "https://api.artic.edu/docs/",
+      "terms_url": "https://www.artic.edu/terms",
+      "authentication": "Anonymous public access in the reference examples.",
+      "pricing": "Public access; no paid plan documented.",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "restricted",
+      "commercial_use_notes": "CC0-designated records and eligible public-domain images support commercial reuse; other content may have restrictions.",
+      "redistribution": "restricted",
+      "redistribution_notes": "Check response-level license information and image rights before redistribution; public-domain/CC0 designations do not cover every resource.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "gov-bc-ca-bcdc",
+      "name": "BC Data Catalogue API",
+      "provider": "Government of British Columbia",
+      "category": "Government data",
+      "summary": "Government of British Columbia publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Government of British Columbia"
+      ],
+      "available_data": [
+        "action"
+      ],
+      "documentation_url": "https://raw.githubusercontent.com/bcgov/api-specs/master/bcdc/bcdc.json",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-11-30",
+      "tags": []
+    },
+    {
+      "slug": "gov-bc-ca-bcgnws",
+      "name": "BC Geographical Names Web Service - REST API",
+      "provider": "Government of British Columbia",
+      "category": "Geographical names",
+      "summary": "Government of British Columbia publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Government of British Columbia"
+      ],
+      "available_data": [
+        "search",
+        "name",
+        "feature",
+        "feature taxonomy",
+        "name authority"
+      ],
+      "documentation_url": "https://raw.githubusercontent.com/bcgov/api-specs/master/bcgnws/bcgnws.json",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-01",
+      "tags": []
+    },
+    {
+      "slug": "bea-regional",
+      "name": "BEA Regional Data",
+      "provider": "U.S. Bureau of Economic Analysis",
+      "category": "Regional economies",
+      "summary": "Regional economic statistics at state and county levels.",
+      "connected_sources": [
+        "BEA Regional dataset"
+      ],
+      "available_data": [
+        "Regional GDP",
+        "Personal income",
+        "Employment"
+      ],
+      "documentation_url": "https://apps.bea.gov/API/signup/",
+      "terms_url": null,
+      "authentication": "BEA API key required.",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": "Dataset-specific reuse and redistribution terms are unverified.",
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-11-30",
+      "tags": []
+    },
+    {
+      "slug": "bls-public-data",
+      "name": "BLS Public Data API",
+      "provider": "U.S. Bureau of Labor Statistics",
+      "category": "Labor markets",
+      "summary": "Published historical time series, including labor-market indicators for available areas.",
+      "connected_sources": [
+        "BLS published time series"
+      ],
+      "available_data": [
+        "Employment and unemployment series",
+        "Historical observations"
+      ],
+      "documentation_url": "https://www.bls.gov/developers/",
+      "terms_url": null,
+      "authentication": "Registration is required for v2; v1 is more limited and open without registration.",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": "Dataset-specific reuse and redistribution terms are unverified.",
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-11-30",
+      "tags": []
+    },
+    {
+      "slug": "core-api",
+      "name": "CORE API v3",
+      "provider": "CORE (The Open University)",
+      "category": "Scholarly literature",
+      "summary": "Searches aggregated research works and exposes metadata and available full text.",
+      "connected_sources": [
+        "Institutional and subject repositories and open-access journals harvested by CORE"
+      ],
+      "available_data": [
+        "Works, identifiers, authors, repository records, links and available full text"
+      ],
+      "documentation_url": "https://content.oacore.vercel.app/services/api",
+      "terms_url": "https://content.oacore.vercel.app/terms",
+      "authentication": "API key issued on registration",
+      "pricing": "Eligibility-based free license. Institutional and enterprise trial advertised. Paid rates unverified.",
+      "pricing_model": "eligibility-based",
+      "pricing_url": "https://content.oacore.vercel.app/services/api",
+      "commercial_use": "restricted",
+      "commercial_use_notes": "A CORE license applies. Contact CORE if the intended product could be monetized or serves restricted beneficiaries, even if the user may qualify for a free license.",
+      "redistribution": "restricted",
+      "redistribution_notes": "Check the CORE API license and each work’s rights. The separate open datasets mentioned in CORE’s terms have their own license.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "census-acs",
+      "name": "Census ACS",
+      "provider": "U.S. Census Bureau",
+      "category": "Housing and population",
+      "summary": "ACS population, household income and housing estimates.",
+      "connected_sources": [
+        "American Community Survey"
+      ],
+      "available_data": [
+        "Population estimates",
+        "Household income",
+        "Housing costs"
+      ],
+      "documentation_url": "https://www.census.gov/programs-surveys/acs/library/handbooks/api.html",
+      "terms_url": "https://www.census.gov/data/developers/about/terms-of-service.html",
+      "authentication": "Check Census API key requirements and limits.",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": "Review Census attribution and API terms before launch.",
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-11-30",
+      "tags": []
+    },
+    {
+      "slug": "embl-ebi-chembl",
+      "name": "ChEMBL REST Web Services",
+      "provider": "EMBL-EBI",
+      "category": "Chemical informatics",
+      "summary": "Searches curated bioactive compounds and associated assays and targets.",
+      "connected_sources": [
+        "ChEMBL database, curated literature and contributed data"
+      ],
+      "available_data": [
+        "Compounds, assay metadata, target records, activity measurements and documents"
+      ],
+      "documentation_url": "https://www.ebi.ac.uk/training/online/courses/chembl-quick-tour/accessing-chembl-data/",
+      "terms_url": "https://chembl.gitbook.io/chembl-interface-documentation/frequently-asked-questions/general-questions",
+      "authentication": "Public examples use no key",
+      "pricing": "The provider documents public web services. A fee schedule is unverified.",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": "Check the ChEMBL data license for the selected records. Coverage of all API responses is unverified.",
+      "redistribution": "unverified",
+      "redistribution_notes": "Check the ChEMBL data license for the selected records. Coverage of all API responses is unverified.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "clinicaltrials-gov",
+      "name": "ClinicalTrials.gov Study API",
+      "provider": "U.S. National Library of Medicine",
+      "category": "Clinical research",
+      "summary": "Retrieve public study registry records and available posted results.",
+      "connected_sources": [
+        "U.S. National Library of Medicine"
+      ],
+      "available_data": [
+        "Study identifiers",
+        "Registration details",
+        "Posted results when available"
+      ],
+      "documentation_url": "https://clinicaltrials.gov/data-api/about-api",
+      "terms_url": null,
+      "authentication": "See the official API specification for access requirements.",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-11-30",
+      "tags": []
+    },
+    {
+      "slug": "us-epa-comptox-ctx",
+      "name": "Computational Toxicology and Exposure (CTX) APIs",
+      "provider": "U.S. Environmental Protection Agency",
+      "category": "Environmental chemistry",
+      "summary": "Provides programmatic access to data used in the CompTox Chemicals Dashboard.",
+      "connected_sources": [
+        "EPA CompTox Chemicals Dashboard and underlying computational toxicology datasets"
+      ],
+      "available_data": [
+        "Chemical identifiers and properties, hazard, exposure and bioactivity data"
+      ],
+      "documentation_url": "https://www.epa.gov/comptox-tools/computational-toxicology-and-exposure-apis-about",
+      "terms_url": "https://www.epa.gov/comptox-tools/computational-toxicology-and-exposure-apis",
+      "authentication": "Free API key required",
+      "pricing": "Free",
+      "pricing_model": "free",
+      "pricing_url": "https://www.epa.gov/comptox-tools/computational-toxicology-and-exposure-apis",
+      "commercial_use": "allowed",
+      "commercial_use_notes": "EPA explicitly permits commercial use of CTX data.",
+      "redistribution": "allowed",
+      "redistribution_notes": "EPA describes CTX data as free of copyright restrictions and offers downloadable copies.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "crossref-rest",
+      "name": "Crossref REST API",
+      "provider": "Crossref",
+      "category": "Scholarly metadata",
+      "summary": "Retrieve publication metadata deposited with Crossref and look up DOI records.",
+      "connected_sources": [
+        "Crossref"
+      ],
+      "available_data": [
+        "DOI records",
+        "Publication metadata",
+        "Deposited references when available"
+      ],
+      "documentation_url": "https://www.crossref.org/documentation/retrieve-metadata/rest-api/",
+      "terms_url": null,
+      "authentication": "Public and enhanced access options are documented.",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-11-30",
+      "tags": []
+    },
+    {
+      "slug": "cdli-rest",
+      "name": "Cuneiform Digital Library Initiative REST API",
+      "provider": "Cuneiform Digital Library Initiative",
+      "category": "Cultural heritage",
+      "summary": "Exports catalog records and machine-readable text for ancient cuneiform artifacts.",
+      "connected_sources": [
+        "CDLI catalog, contributing collections and scholarly editions"
+      ],
+      "available_data": [
+        "Artifact and collection metadata, inscriptions, transliterations, bibliographies and linked data"
+      ],
+      "documentation_url": "https://cdli.earth/docs/api",
+      "terms_url": "https://cdli.earth/terms-of-use",
+      "authentication": "Public export examples use no key",
+      "pricing": "General API pricing unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "restricted",
+      "commercial_use_notes": "Commercial image use requires prior written permission. Blanket commercial clearance for text and metadata is unverified.",
+      "redistribution": "restricted",
+      "redistribution_notes": "Text can be copied and reused under fair academic practice with source acknowledgment requested for substantial reuse. Image publication requires permission.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "datamuse-lexical-search",
+      "name": "Datamuse API",
+      "provider": "Datamuse",
+      "category": "Lexical search",
+      "summary": "Find and rank words by meaning, spelling, sound or context and power autocomplete.",
+      "connected_sources": [
+        "WordNet and other corpora and lexical datasets identified in the API docs"
+      ],
+      "available_data": [
+        "Ranked word matches and suggestions, with optional lexical metadata"
+      ],
+      "documentation_url": "https://www.datamuse.com/api/",
+      "terms_url": "https://www.datamuse.com/api/#usage",
+      "authentication": "Keyless through January 31, 2027; API key required starting February 1, 2027.",
+      "pricing": "Free keyless access through January 31, 2027. From February 1, the documented key limit is 100,000 requests per day. Charges for higher limits are unverified.",
+      "pricing_model": "free",
+      "pricing_url": "https://www.datamuse.com/api/",
+      "commercial_use": "restricted",
+      "commercial_use_notes": "Current usage notes describe unrestricted calls up to the stated limit; contact Datamuse for customer-facing use and acknowledge it in publicly available app documentation.",
+      "redistribution": "unverified",
+      "redistribution_notes": "Unverified for bulk redistribution of API responses or underlying lexical sources.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "deepgram-speech",
+      "name": "Deepgram API",
+      "provider": "Deepgram",
+      "category": "Speech AI",
+      "summary": "Transcribe live or prerecorded speech, synthesize speech or run voice agent workflows.",
+      "connected_sources": [
+        "Customer audio or text and Deepgram speech models"
+      ],
+      "available_data": [
+        "Transcripts, timing and speaker metadata where supported; synthesized audio and voice-agent responses"
+      ],
+      "documentation_url": "https://developers.deepgram.com/reference/deepgram-api-overview",
+      "terms_url": "https://deepgram.com/terms",
+      "authentication": "API key using Token authentication; supported endpoints can accept temporary Bearer tokens.",
+      "pricing": "Usage-based rates by model and feature; pay-as-you-go and higher-volume plans.",
+      "pricing_model": "usage-based",
+      "pricing_url": "https://deepgram.com/pricing",
+      "commercial_use": "restricted",
+      "commercial_use_notes": "Terms allow integration into an application with material independent functionality. Stand-alone service resale is prohibited.",
+      "redistribution": "restricted",
+      "redistribution_notes": "Terms §§2.4 and 3.4–3.5 preserve rights the customer already has and subject external output use to the terms. Rights to distribute a specific output depend on input rights and applicable law.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "eia-open-data",
+      "name": "EIA Open Data API",
+      "provider": "U.S. Energy Information Administration",
+      "category": "Energy",
+      "summary": "Retrieve published energy statistics through data routes and series filters.",
+      "connected_sources": [
+        "U.S. Energy Information Administration"
+      ],
+      "available_data": [
+        "Electricity statistics",
+        "Petroleum statistics",
+        "Energy series metadata"
+      ],
+      "documentation_url": "https://www.eia.gov/opendata/documentation.php",
+      "terms_url": null,
+      "authentication": "Free registration for an API key.",
+      "pricing": "Free API key registration",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-11-30",
+      "tags": []
+    },
+    {
+      "slug": "nasa-eonet",
+      "name": "Earth Observatory Natural Event Tracker (EONET) API v3",
+      "provider": "NASA Goddard Space Flight Center",
+      "category": "Earth observation",
+      "summary": "Curated natural-event metadata with links to relevant map imagery.",
+      "connected_sources": [
+        "NASA Earth Observatory, NASA Earth Science Data Systems, contributing event agencies and WMS/WMTS layers"
+      ],
+      "available_data": [
+        "Events, dates, geometries, magnitudes, categories, sources and layers"
+      ],
+      "documentation_url": "https://eonet.gsfc.nasa.gov/docs/v3",
+      "terms_url": "https://eonet.gsfc.nasa.gov/what-is-eonet",
+      "authentication": "Public examples use no key",
+      "pricing": "Unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": "Unverified for combined metadata and linked imagery. NASA describes the metadata as intended for visualization and general information.",
+      "redistribution": "unverified",
+      "redistribution_notes": "Unverified across contributors and linked layers.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "electricity-maps-api",
+      "name": "Electricity Maps API",
+      "provider": "Electricity Maps",
+      "category": "Electricity and emissions",
+      "summary": "Measure and forecast electricity supply and emissions by grid zone.",
+      "connected_sources": [
+        "Grid operators and electricity data providers",
+        "Electricity Maps models",
+        "Nord Pool and EPEX for some measured prices"
+      ],
+      "available_data": [
+        "Carbon intensity, generation mix, flows, and electricity price signals; history and forecasts vary by signal"
+      ],
+      "documentation_url": "https://app.electricitymaps.com/api/docs/reference",
+      "terms_url": "https://help.electricitymaps.com/en/articles/11750446-terms-of-service",
+      "authentication": "API token in auth-token header.",
+      "pricing": "Paid API access for commercial use. Other access depends on use-case eligibility and plan.",
+      "pricing_model": "freemium",
+      "pricing_url": "https://www.electricitymaps.com/pricing",
+      "commercial_use": "restricted",
+      "commercial_use_notes": "Paid license required for commercial use. Internal and external commercial rights differ.",
+      "redistribution": "restricted",
+      "redistribution_notes": "External rights depend on agreement and attribution. Unmodified-data distribution generally needs written consent; third-party licensed data requires permission from its provider.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "elevenlabs-audio",
+      "name": "ElevenLabs API",
+      "provider": "ElevenLabs",
+      "category": "Voice and audio AI",
+      "summary": "Generate or transform audio and integrate transcription and conversational voice features.",
+      "connected_sources": [
+        "Customer text or audio and ElevenLabs voices and models",
+        "optional voice catalog"
+      ],
+      "available_data": [
+        "Synthesized speech, speech-to-text, dubbing and conversational audio"
+      ],
+      "documentation_url": "https://elevenlabs.io/docs/api-reference/introduction",
+      "terms_url": "https://elevenlabs.io/terms-of-use",
+      "authentication": "API key in xi-api-key header for standard authenticated requests.",
+      "pricing": "Free and paid credit-based subscriptions with feature and usage limits.",
+      "pricing_model": "freemium",
+      "pricing_url": "https://elevenlabs.io/pricing",
+      "commercial_use": "restricted",
+      "commercial_use_notes": "Paid plans include commercial licensing for eligible outputs. Feature, voice and regional terms can add restrictions.",
+      "redistribution": "restricted",
+      "redistribution_notes": "Eligible output may be publishable under the applicable license. Verify voice, input and product-specific terms for each use; bundling the service has separate OEM terms.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "ensembl-rest",
+      "name": "Ensembl REST API",
+      "provider": "EMBL-EBI Ensembl",
+      "category": "Genomics",
+      "summary": "Queries reference genome annotations and comparative genomics by species, identifier or region.",
+      "connected_sources": [
+        "Ensembl genome annotations and comparative genomics datasets"
+      ],
+      "available_data": [
+        "Genes, transcripts, sequences, orthologues, variants and variant effect annotations"
+      ],
+      "documentation_url": "https://rest.ensembl.org/documentation/",
+      "terms_url": "https://www.ensembl.org/about/articles/ensembl-content-disclaimer",
+      "authentication": "Public examples use no key",
+      "pricing": "Public REST examples are documented. A fee schedule is unverified.",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": "Subject to original data owner rights and any Ensembl-specific terms. Blanket clearance unverified.",
+      "redistribution": "unverified",
+      "redistribution_notes": "Subject to original data owner rights and any Ensembl-specific terms. Blanket clearance unverified.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "europe-pmc-articles",
+      "name": "Europe PMC Articles RESTful API",
+      "provider": "EMBL-EBI, on behalf of the Europe PMC Funders’ Group",
+      "category": "Scholarly literature",
+      "summary": "Searches life-science literature and returns records, citations and available open-access full text.",
+      "connected_sources": [
+        "PubMed, PubMed Central, preprint servers, Agricola and other literature sources"
+      ],
+      "available_data": [
+        "Bibliographic records, references, citation counts, database cross-references and available full-text XML"
+      ],
+      "documentation_url": "https://dev.europepmc.org/RestfulWebService",
+      "terms_url": "https://dev.europepmc.org/Copyright",
+      "authentication": "Public examples use no key",
+      "pricing": "The provider documents public query examples. A fee schedule is unverified.",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "restricted",
+      "commercial_use_notes": "Article-specific. Use a license that permits commercial use for the selected full text. Blanket metadata clearance unverified.",
+      "redistribution": "restricted",
+      "redistribution_notes": "Article-specific. Check the individual article license and use the designated open-access routes.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "europeana-search-record",
+      "name": "Europeana Search and Record APIs",
+      "provider": "Europeana Foundation-led consortium",
+      "category": "Cultural heritage",
+      "summary": "Searches digitized European heritage collections and retrieves individual item records.",
+      "connected_sources": [
+        "European museums, libraries, archives and other contributing heritage institutions"
+      ],
+      "available_data": [
+        "Descriptive records for artworks, photographs, books and other objects, with rights and media links"
+      ],
+      "documentation_url": "https://api.europeana.eu/en",
+      "terms_url": "https://www.europeana.eu/en/rights/terms-of-use",
+      "authentication": "Free personal API key via Europeana account. Other access methods may differ.",
+      "pricing": "Free personal key. Project-level pricing unverified.",
+      "pricing_model": "free",
+      "pricing_url": "https://api.europeana.eu/en",
+      "commercial_use": "restricted",
+      "commercial_use_notes": "Allowed for CC0 descriptive metadata. Digital objects and previews follow their rights statements.",
+      "redistribution": "restricted",
+      "redistribution_notes": "CC0 metadata may be redistributed. Digital objects and previews follow their rights statements.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "fao-faostat",
+      "name": "FAOSTAT API Developer Portal",
+      "provider": "Food and Agriculture Organization of the United Nations",
+      "category": "Agricultural statistics",
+      "summary": "Queries FAOSTAT statistical domains in JSON or CSV by area, item, element and year.",
+      "connected_sources": [
+        "FAOSTAT corporate statistical datasets and metadata"
+      ],
+      "available_data": [
+        "Food and agriculture time series, production, trade, food balances and dimension codes"
+      ],
+      "documentation_url": "https://www.fao.org/faostat/en/docs/redoc-static.html",
+      "terms_url": "https://www.fao.org/contact-us/terms/db-terms-of-use/",
+      "authentication": "Registered access token required for data API access.",
+      "pricing": "Free personal access token and free datasets. Other access tiers unverified.",
+      "pricing_model": "free",
+      "pricing_url": "https://www.fao.org/statistics/highlights-archive/highlights-detail/faostat-launches-a-new-api-developer-portal-to-make-data-access-easier/en",
+      "commercial_use": "restricted",
+      "commercial_use_notes": "Usually CC BY 4.0 where unspecified, subject to FAO database terms, including restrictions on promotion and implied endorsement.",
+      "redistribution": "restricted",
+      "redistribution_notes": "Usually allowed under CC BY 4.0 with attribution and applicable FAO database terms. Check any dataset-specific exceptions.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "nasa-firms",
+      "name": "Fire Information for Resource Management System (FIRMS) API",
+      "provider": "NASA LANCE / EOSDIS",
+      "category": "Earth observation",
+      "summary": "Delivers satellite active-fire and thermal-anomaly detections by region or country.",
+      "connected_sources": [
+        "MODIS Terra/Aqua and VIIRS satellite products"
+      ],
+      "available_data": [
+        "Coordinates, acquisition times, detection confidence, fire radiative power and data availability"
+      ],
+      "documentation_url": "https://firms2.modaps.eosdis.nasa.gov/api/",
+      "terms_url": "https://doi.org/10.5067/DOC/ESCO/ESDS-RFC-055",
+      "authentication": "MAP_KEY required",
+      "pricing": "Free MAP_KEY",
+      "pricing_model": "free",
+      "pricing_url": "https://firms.modaps.eosdis.nasa.gov/api/map_key/",
+      "commercial_use": "restricted",
+      "commercial_use_notes": "Open NASA Earth science data are generally available for use. Check the product and any third-party conditions.",
+      "redistribution": "restricted",
+      "redistribution_notes": "Generally reusable for open NASA products. Follow dataset citation guidance and check product-specific exceptions.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "firecrawl-hosted",
+      "name": "Firecrawl API",
+      "provider": "Firecrawl",
+      "category": "Web data extraction",
+      "summary": "Turn web pages into structured or LLM-ready content through scraping, crawling and search.",
+      "connected_sources": [
+        "User-selected web pages and sources returned by the search service"
+      ],
+      "available_data": [
+        "Markdown, structured JSON, links and metadata depending on operation"
+      ],
+      "documentation_url": "https://docs.firecrawl.dev/introduction",
+      "terms_url": "https://www.firecrawl.dev/terms-of-service",
+      "authentication": "Bearer API key for hosted API.",
+      "pricing": "Free allowance and paid credit-based hosted plans.",
+      "pricing_model": "freemium",
+      "pricing_url": "https://www.firecrawl.dev/pricing",
+      "commercial_use": "restricted",
+      "commercial_use_notes": "Paid service is offered subject to use restrictions and the customer's authority to access target material.",
+      "redistribution": "unverified",
+      "redistribution_notes": "Rights to share extracted content depend on the source and applicable permissions; a blanket grant is unverified.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "us-treasury-fiscal-data",
+      "name": "Fiscal Data API",
+      "provider": "U.S. Treasury Bureau of the Fiscal Service",
+      "category": "Government finance",
+      "summary": "Query official U.S. federal fiscal datasets in machine-readable formats.",
+      "connected_sources": [
+        "Treasury debt management, accounting and other Fiscal Service systems"
+      ],
+      "available_data": [
+        "Federal debt, receipts and outlays, interest rates and Treasury exchange rates"
+      ],
+      "documentation_url": "https://fiscaldata.treasury.gov/api-documentation/",
+      "terms_url": "https://fiscaldata.treasury.gov/about-us/#licensing",
+      "authentication": "Public requests without an API key.",
+      "pricing": "Free public data access; see API documentation.",
+      "pricing_model": "free",
+      "pricing_url": "https://fiscaldata.treasury.gov/api-documentation/",
+      "commercial_use": "allowed",
+      "commercial_use_notes": "Fiscal Data licensing explicitly permits commercial use of data on the site.",
+      "redistribution": "allowed",
+      "redistribution_notes": "Fiscal Data licensing explicitly permits copying, adapting and redistributing the data.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "freesound-api",
+      "name": "Freesound API v2",
+      "provider": "Freesound / Music Technology Group, Universitat Pompeu Fabra",
+      "category": "Sound effects and audio",
+      "summary": "Search and preview community-contributed sounds and access eligible downloads.",
+      "connected_sources": [
+        "Freesound community uploads"
+      ],
+      "available_data": [
+        "Sound search, metadata, previews and selected download and account actions"
+      ],
+      "documentation_url": "https://freesound.org/docs/api/",
+      "terms_url": "https://freesound.org/docs/api/terms_of_use.html",
+      "authentication": "API token for most reads; OAuth 2.0 for downloads and restricted actions.",
+      "pricing": "Free for noncommercial API use; contact Freesound for commercial licensing.",
+      "pricing_model": "eligibility-based",
+      "pricing_url": "https://freesound.org/docs/api/terms_of_use.html",
+      "commercial_use": "restricted",
+      "commercial_use_notes": "Commercial API use requires a separately arranged license; each sound also has its own license.",
+      "redistribution": "restricted",
+      "redistribution_notes": "Per-sound license governs redistribution, including attribution and noncommercial restrictions where applicable.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "gbif",
+      "name": "GBIF Occurrence API",
+      "provider": "Global Biodiversity Information Facility",
+      "category": "Biodiversity",
+      "summary": "Search biodiversity occurrence records contributed by publishing organizations.",
+      "connected_sources": [
+        "Global Biodiversity Information Facility"
+      ],
+      "available_data": [
+        "Occurrence records",
+        "Dataset identifiers",
+        "Taxonomic names"
+      ],
+      "documentation_url": "https://techdocs.gbif.org/en/openapi/",
+      "terms_url": "https://www.gbif.org/terms/data-user",
+      "authentication": "Search and download have different authentication requirements.",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-11-30",
+      "tags": []
+    },
+    {
+      "slug": "gov-bc-ca-geomark",
+      "name": "Geomark Web Service REST API",
+      "provider": "Government of British Columbia",
+      "category": "Public services and geography",
+      "summary": "Government of British Columbia publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Government of British Columbia"
+      ],
+      "available_data": [
+        "boundingBox",
+        "feature",
+        "info",
+        "parts",
+        "point"
+      ],
+      "documentation_url": "https://raw.githubusercontent.com/bcgov/api-specs/master/geomark/geomark.json",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-01",
+      "tags": []
+    },
+    {
+      "slug": "gov-bc-ca-gwells",
+      "name": "Groundwater Wells, Aquifers and Registry API",
+      "provider": "Government of British Columbia",
+      "category": "Water resources",
+      "summary": "Government of British Columbia publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Government of British Columbia"
+      ],
+      "available_data": [
+        "aquifer-codes",
+        "aquifers",
+        "cities",
+        "config",
+        "drillers",
+        "keycloak"
+      ],
+      "documentation_url": "https://raw.githubusercontent.com/bcgov/api-specs/master/gwells/gwells.json",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-01",
+      "tags": []
+    },
+    {
+      "slug": "home-assistant-rest",
+      "name": "Home Assistant REST API",
+      "provider": "Home Assistant project",
+      "category": "Local smart-home integration",
+      "summary": "Read and control a Home Assistant instance over HTTP using the permissions of a local account.",
+      "connected_sources": [
+        "The user's Home Assistant installation and its connected integrations"
+      ],
+      "available_data": [
+        "Entity states and history, events, services and configuration data"
+      ],
+      "documentation_url": "https://contributors.home-assistant.io/core/internals/rest-api/",
+      "terms_url": "https://github.com/home-assistant/core/blob/dev/LICENSE.md",
+      "authentication": "Bearer token, commonly a long-lived access token from the instance.",
+      "pricing": "Free self-hosted software; optional hosted cloud services are separate.",
+      "pricing_model": "self-hosted",
+      "pricing_url": "https://www.home-assistant.io/faq/is-it-free/",
+      "commercial_use": "unverified",
+      "commercial_use_notes": "Apache 2.0 permits commercial use of Home Assistant Core, subject to its license. Integration terms may apply to sourced data.",
+      "redistribution": "unverified",
+      "redistribution_notes": "Core software can be redistributed under Apache 2.0 conditions. API data rights depend on devices, integrations and permissions.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "nasa-jpl-horizons",
+      "name": "JPL Horizons API",
+      "provider": "NASA Jet Propulsion Laboratory, Solar System Dynamics",
+      "category": "Astronomy",
+      "summary": "Computes solar-system ephemerides for selected targets, times and observing locations.",
+      "connected_sources": [
+        "JPL Horizons system, planetary ephemerides and small-body orbit solutions"
+      ],
+      "available_data": [
+        "Observer ephemerides, state vectors and osculating orbital elements"
+      ],
+      "documentation_url": "https://ssd-api.jpl.nasa.gov/doc/horizons.html",
+      "terms_url": "https://ssd-api.jpl.nasa.gov/doc/",
+      "authentication": "Public examples use no key",
+      "pricing": "Unverified fee schedule",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": "Unverified for general commercial use. SSD fair-use policy prohibits embedding the API in websites.",
+      "redistribution": "unverified",
+      "redistribution_notes": "Unverified for output redistribution under a data-specific license.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "nasa-jpl-small-body-mission-design",
+      "name": "JPL Small-Body Mission Design API",
+      "provider": "NASA Jet Propulsion Laboratory, Solar System Dynamics",
+      "category": "Space mission planning",
+      "summary": "Finds accessible asteroids and comets and returns precomputed trajectory options.",
+      "connected_sources": [
+        "JPL Small-Body Database and SSD mission design suite"
+      ],
+      "available_data": [
+        "Launch and arrival dates, time of flight, delta-v, trajectory trade-off grids and extension candidates"
+      ],
+      "documentation_url": "https://ssd-api.jpl.nasa.gov/doc/mdesign.html",
+      "terms_url": "https://ssd-api.jpl.nasa.gov/doc/",
+      "authentication": "Public examples use no key",
+      "pricing": "Unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": "Unverified for general commercial use. SSD fair-use policy prohibits embedding the API in websites.",
+      "redistribution": "unverified",
+      "redistribution_notes": "Unverified for output redistribution under a data-specific license.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "loc-collections",
+      "name": "Library of Congress Collections API",
+      "provider": "Library of Congress",
+      "category": "Libraries and history",
+      "summary": "Search or browse structured information about online Library of Congress collections and items.",
+      "connected_sources": [
+        "Library of Congress"
+      ],
+      "available_data": [
+        "Collection metadata",
+        "Item metadata",
+        "Search facets"
+      ],
+      "documentation_url": "https://www.loc.gov/apis/",
+      "terms_url": null,
+      "authentication": "See public JSON request examples.",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-11-30",
+      "tags": []
+    },
+    {
+      "slug": "mbta-v3",
+      "name": "MBTA V3 API",
+      "provider": "Massachusetts Bay Transportation Authority",
+      "category": "Public transit",
+      "summary": "Retrieve MBTA transit data for routes, stops, schedules, and service changes.",
+      "connected_sources": [
+        "Massachusetts Bay Transportation Authority"
+      ],
+      "available_data": [
+        "Routes and stops",
+        "Schedules and predictions",
+        "Service alerts"
+      ],
+      "documentation_url": "https://api-v3.mbta.com/docs/swagger/index.html",
+      "terms_url": null,
+      "authentication": "See the MBTA client portal for key and limit guidance.",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-11-30",
+      "tags": []
+    },
+    {
+      "slug": "mediawiki-action",
+      "name": "MediaWiki Action API",
+      "provider": "Wikimedia Foundation / MediaWiki",
+      "category": "Collaborative knowledge",
+      "summary": "Query page information and perform supported actions on a MediaWiki installation.",
+      "connected_sources": [
+        "Wikimedia Foundation / MediaWiki"
+      ],
+      "available_data": [
+        "Page information",
+        "Revision information",
+        "Search results"
+      ],
+      "documentation_url": "https://www.mediawiki.org/wiki/API:Main_page",
+      "terms_url": null,
+      "authentication": "Authentication varies with the wiki and action.",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-11-30",
+      "tags": []
+    },
+    {
+      "slug": "nasa-exoplanet-tap",
+      "name": "NASA Exoplanet Archive TAP",
+      "provider": "NASA Exoplanet Archive",
+      "category": "Astronomy",
+      "summary": "Query published exoplanet archive tables using the Table Access Protocol.",
+      "connected_sources": [
+        "NASA Exoplanet Archive"
+      ],
+      "available_data": [
+        "Planetary system parameters",
+        "Host-star parameters",
+        "Archive references"
+      ],
+      "documentation_url": "https://exoplanetarchive.ipac.caltech.edu/docs/TAP/usingTAP.html",
+      "terms_url": null,
+      "authentication": "See public TAP request examples.",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-11-30",
+      "tags": []
+    },
+    {
+      "slug": "noaa-climate-data-online",
+      "name": "NOAA Climate Data Online",
+      "provider": "NOAA NCEI",
+      "category": "Weather and climate",
+      "summary": "Weather and climate observations with dataset, station, and location metadata.",
+      "connected_sources": [
+        "Climate Data Online"
+      ],
+      "available_data": [
+        "Station observations",
+        "Climate datasets",
+        "Location metadata"
+      ],
+      "documentation_url": "https://www.ncei.noaa.gov/cdo-web/webservices/v2",
+      "terms_url": null,
+      "authentication": "Access token required; documentation lists request limits.",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": "Dataset-specific commercial terms are unverified.",
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-11-30",
+      "tags": []
+    },
+    {
+      "slug": "nws-weather",
+      "name": "NWS Web Service API",
+      "provider": "National Weather Service",
+      "category": "Weather and climate",
+      "summary": "Fetch U.S. forecasts, alerts, and observations from NWS endpoints.",
+      "connected_sources": [
+        "National Weather Service"
+      ],
+      "available_data": [
+        "Point forecasts",
+        "Active alerts",
+        "Station observations"
+      ],
+      "documentation_url": "https://www.weather.gov/documentation/services-web-api",
+      "terms_url": null,
+      "authentication": "Provide an identifying User-Agent as documented.",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-11-30",
+      "tags": []
+    },
+    {
+      "slug": "open-food-facts",
+      "name": "Open Food Facts API",
+      "provider": "Open Food Facts",
+      "category": "Food and consumer information",
+      "summary": "Look up and search contributor-maintained packaged-food product records.",
+      "connected_sources": [
+        "Open Food Facts"
+      ],
+      "available_data": [
+        "Barcode identifiers",
+        "Ingredient lists when available",
+        "Nutrition fields when available"
+      ],
+      "documentation_url": "https://openfoodfacts.github.io/openfoodfacts-server/api/",
+      "terms_url": "https://openfoodfacts.github.io/openfoodfacts-server/api/tutorials/license-be-on-the-legal-side/",
+      "authentication": "Review endpoint and User-Agent requirements in the official guide.",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-11-30",
+      "tags": []
+    },
+    {
+      "slug": "openalex",
+      "name": "OpenAlex API",
+      "provider": "OpenAlex",
+      "category": "Scholarly discovery",
+      "summary": "Find scholarly works and related research entities in the OpenAlex index.",
+      "connected_sources": [
+        "OpenAlex"
+      ],
+      "available_data": [
+        "Works",
+        "Authors",
+        "Institutions"
+      ],
+      "documentation_url": "https://docs.openalex.org/",
+      "terms_url": null,
+      "authentication": "Check OpenAlex Access documentation for key and usage requirements.",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-11-30",
+      "tags": []
+    },
+    {
+      "slug": "fec-gov-fec",
+      "name": "OpenFEC",
+      "provider": "Federal Election Commission",
+      "category": "Election finance",
+      "summary": "Federal Election Commission publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Federal Election Commission"
+      ],
+      "available_data": [
+        "audit",
+        "dates",
+        "candidate",
+        "committee",
+        "filings",
+        "financial"
+      ],
+      "documentation_url": "https://api.open.fec.gov/swagger/",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-11-30",
+      "tags": []
+    },
+    {
+      "slug": "openverse-media-search",
+      "name": "Openverse API",
+      "provider": "Openverse, a WordPress project",
+      "category": "Open media discovery",
+      "summary": "Search an index of openly licensed and public-domain media and follow links to originals.",
+      "connected_sources": [
+        "Participating media providers including Wikimedia Commons, Flickr and Freesound"
+      ],
+      "available_data": [
+        "Image and audio metadata, attribution, license, source and media URLs"
+      ],
+      "documentation_url": "https://docs.openverse.org/api/",
+      "terms_url": "https://docs.openverse.org/terms_of_service",
+      "authentication": "Anonymous limited access or OAuth 2.0 client credentials for higher quotas.",
+      "pricing": "Public access with rate limits; terms reserve fees for commercial or heavy use. No tariff verified.",
+      "pricing_model": "unverified",
+      "pricing_url": "https://docs.openverse.org/terms_of_service#fees",
+      "commercial_use": "restricted",
+      "commercial_use_notes": "Terms contemplate commercial use with requirements including app attribution and possible fees; confirm individual media rights.",
+      "redistribution": "restricted",
+      "redistribution_notes": "Verify each item's original license and source for redistribution; terms prohibit scraping the Openverse catalog.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "openstreetmap-overpass",
+      "name": "Overpass API",
+      "provider": "Overpass API project and instance operators",
+      "category": "Geospatial query",
+      "summary": "Select OpenStreetMap objects by area, tags and relationships using a read-only query service.",
+      "connected_sources": [
+        "OpenStreetMap database replicated by each operator"
+      ],
+      "available_data": [
+        "Nodes, ways, relations, tags and geometry; historical depth varies by instance"
+      ],
+      "documentation_url": "https://wiki.openstreetmap.org/wiki/Overpass_API",
+      "terms_url": "https://www.openstreetmap.org/copyright",
+      "authentication": "Common public instances accept anonymous queries; operator policies vary.",
+      "pricing": "Public shared instances have usage limits. Self-hosting incurs operator costs; no common pricing schedule.",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "restricted",
+      "commercial_use_notes": "OSM data permits commercial use under ODbL. Hosted access is subject to instance policy.",
+      "redistribution": "restricted",
+      "redistribution_notes": "Attribute OSM and meet the ODbL obligations relevant to database redistribution and derivative databases.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "particle-cloud",
+      "name": "Particle Cloud API",
+      "provider": "Particle by Digi",
+      "category": "IoT fleet management",
+      "summary": "Manage connected devices and products and stream device events through Particle Device Cloud.",
+      "connected_sources": [
+        "Enrolled Particle devices, products and cloud integrations"
+      ],
+      "available_data": [
+        "Device inventory, variables, events, functions, product fleets and firmware management"
+      ],
+      "documentation_url": "https://docs.particle.io/reference/cloud-apis/api/",
+      "terms_url": "https://www.particle.io/legal/terms-of-service/",
+      "authentication": "Particle access token, with scoped credentials for applicable product workflows.",
+      "pricing": "Free and paid platform tiers with Data Operations and connectivity allowances.",
+      "pricing_model": "freemium",
+      "pricing_url": "https://www.particle.io/pricing/",
+      "commercial_use": "restricted",
+      "commercial_use_notes": "Terms contemplate products sold or distributed with Particle platform integration, subject to the agreement.",
+      "redistribution": "restricted",
+      "redistribution_notes": "Terms restrict reselling or distributing platform access; general telemetry redistribution rights unverified.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "pleiades-gazetteer",
+      "name": "Pleiades Gazetteer data interfaces",
+      "provider": "Pleiades project (Ancient World Mapping Center and Institute for the Study of the Ancient World)",
+      "category": "Historical geography",
+      "summary": "Publishes an ancient-world gazetteer through individual place representations and downloadable datasets.",
+      "connected_sources": [
+        "Pleiades contributors and historical gazetteer sources including the Barrington Atlas"
+      ],
+      "available_data": [
+        "Place names, locations, coordinates, temporal attestations and related places. Per-place JSON, Atom and KML, plus bulk downloads."
+      ],
+      "documentation_url": "https://pleiades.stoa.org/docs/partners/how-to-get-pleiades-data",
+      "terms_url": "https://pleiades.stoa.org/downloads",
+      "authentication": "Public data downloads and place representations",
+      "pricing": "Public downloads available. Separate service pricing unverified.",
+      "pricing_model": "unverified",
+      "pricing_url": "https://pleiades.stoa.org/downloads",
+      "commercial_use": "allowed",
+      "commercial_use_notes": "Allowed for the CC BY 3.0 gazetteer data with attribution.",
+      "redistribution": "allowed",
+      "redistribution_notes": "Sharing and adaptation allowed under CC BY 3.0 with attribution. Check separately credited materials.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "ncbi-pubchem-pug-rest",
+      "name": "PubChem PUG REST API",
+      "provider": "NCBI, U.S. National Library of Medicine",
+      "category": "Chemical informatics",
+      "summary": "Retrieves chemical records and properties by identifier or structure.",
+      "connected_sources": [
+        "PubChem Compound, Substance and BioAssay, populated by contributing organizations"
+      ],
+      "available_data": [
+        "Structures, identifiers, properties, deposit records and bioactivity summaries"
+      ],
+      "documentation_url": "https://pubchem.ncbi.nlm.nih.gov/docs/pug-rest-tutorial",
+      "terms_url": "https://pubchem.ncbi.nlm.nih.gov/pcfe/docs/markdown/downloads.md",
+      "authentication": "Keyless. NCBI says keys and whitelists are unavailable for exceeding limits.",
+      "pricing": "Free PubChem access",
+      "pricing_model": "free",
+      "pricing_url": "https://pubchem.ncbi.nlm.nih.gov/pcfe/docs/markdown/downloads.md",
+      "commercial_use": "restricted",
+      "commercial_use_notes": "Source-specific. Some contributed content has noncommercial terms.",
+      "redistribution": "restricted",
+      "redistribution_notes": "Source-specific. Follow contributor terms for the selected records.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "ripe-ncc-ripestat",
+      "name": "RIPEstat Data API",
+      "provider": "RIPE NCC",
+      "category": "Internet infrastructure",
+      "summary": "Look up current and historical Internet number-resource and routing information by IP, prefix or ASN.",
+      "connected_sources": [
+        "RIPE RIS",
+        "RIPE Database",
+        "other regional Internet registries and third-party datasets"
+      ],
+      "available_data": [
+        "BGP visibility and announcements, registration, RPKI and routing history"
+      ],
+      "documentation_url": "https://stat.ripe.net/docs/data-api/ripestat-data-api",
+      "terms_url": "https://www.ripe.net/about-us/legal/ripestat-service-terms-and-conditions/",
+      "authentication": "Public without a key; registration requested for regular use above 1,000 requests/day.",
+      "pricing": "Public access; no paid tariff listed in the API rules.",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "restricted",
+      "commercial_use_notes": "Written RIPE NCC permission required for commercial use under Article 3.3.",
+      "redistribution": "prohibited",
+      "redistribution_notes": "Article 3.3 prohibits repackaging, compiling and redistributing the service or data; source-specific terms can also apply.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "replicate-inference",
+      "name": "Replicate HTTP API",
+      "provider": "Replicate",
+      "category": "Hosted model inference",
+      "summary": "Run machine-learning model predictions and manage deployments and related workflows over HTTP.",
+      "connected_sources": [
+        "Customer inputs and Replicate-hosted first- and third-party model deployments"
+      ],
+      "available_data": [
+        "Prediction results such as images, audio or text, depending on model; metadata and status"
+      ],
+      "documentation_url": "https://replicate.com/docs/reference/http",
+      "terms_url": "https://replicate.com/terms",
+      "authentication": "Bearer API token.",
+      "pricing": "Usage-based pricing by model output, runtime or hardware, depending on model and deployment.",
+      "pricing_model": "usage-based",
+      "pricing_url": "https://replicate.com/pricing",
+      "commercial_use": "restricted",
+      "commercial_use_notes": "Terms section 5.1 allows commercial output uses subject to the model's applicable third-party terms.",
+      "redistribution": "restricted",
+      "redistribution_notes": "Output sale or publication is subject to model terms and other applicable rights; check the exact model.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "sec-edgar",
+      "name": "SEC EDGAR Data APIs",
+      "provider": "U.S. Securities and Exchange Commission",
+      "category": "Financial filings",
+      "summary": "Retrieve EDGAR filing histories and extracted XBRL financial statement data.",
+      "connected_sources": [
+        "U.S. Securities and Exchange Commission"
+      ],
+      "available_data": [
+        "Company filing histories",
+        "Company identifiers",
+        "XBRL company facts"
+      ],
+      "documentation_url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+      "terms_url": null,
+      "authentication": "No API key for data.sec.gov data APIs; follow SEC automated access guidance.",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-11-30",
+      "tags": []
+    },
+    {
+      "slug": "ai2-semantic-scholar-graph",
+      "name": "Semantic Scholar Academic Graph API",
+      "provider": "Allen Institute for AI (Ai2)",
+      "category": "Scholarly literature",
+      "summary": "Queries publication and author records and traverses scholarly citation relationships.",
+      "connected_sources": [
+        "Semantic Scholar Academic Graph, publisher and repository records"
+      ],
+      "available_data": [
+        "Papers, authors, citations, references, identifiers and selected open-access links"
+      ],
+      "documentation_url": "https://api.semanticscholar.org/api-docs",
+      "terms_url": "https://api.semanticscholar.org/license/",
+      "authentication": "Some endpoints are public. API key available by request and required for some uses or endpoints.",
+      "pricing": "Public access and API keys are documented. Pricing is unverified.",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "restricted",
+      "commercial_use_notes": "Contact Ai2 for an expanded license for commercial purposes.",
+      "redistribution": "restricted",
+      "redistribution_notes": "Standard license limits distribution to its permitted uses. Check expanded terms for broader redistribution.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "smithsonian-open-access",
+      "name": "Smithsonian Open Access API",
+      "provider": "Smithsonian Institution",
+      "category": "Museum collections",
+      "summary": "Search or retrieve records from Smithsonian Open Access collections.",
+      "connected_sources": [
+        "Smithsonian Institution"
+      ],
+      "available_data": [
+        "Collection object metadata",
+        "Open Access records",
+        "Media references where available"
+      ],
+      "documentation_url": "https://www.si.edu/openaccess/devtools",
+      "terms_url": null,
+      "authentication": "Developer key required according to the Open Access documentation.",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-11-30",
+      "tags": []
+    },
+    {
+      "slug": "un-statistics-comtrade",
+      "name": "UN Comtrade API",
+      "provider": "United Nations Statistics Division",
+      "category": "International trade statistics",
+      "summary": "Retrieve official trade statistics across reporters, trading partners, commodities and periods.",
+      "connected_sources": [
+        "Official submissions from national statistical authorities and UN Comtrade processing"
+      ],
+      "available_data": [
+        "Imports, exports, trade values and quantities; standard Data API plus premium Bulk and Async APIs"
+      ],
+      "documentation_url": "https://comtrade.un.org/en/api-docs",
+      "terms_url": "https://comtrade.un.org/en/license-agreement",
+      "authentication": "Subscription API key for registered Data API access; public preview is a distinct access path.",
+      "pricing": "Registered free tier and paid Premium Individual and Institutional subscriptions.",
+      "pricing_model": "freemium",
+      "pricing_url": "https://comtrade.un.org/en/subscriptions",
+      "commercial_use": "restricted",
+      "commercial_use_notes": "License section 5 requires prior written UN permission for commercial exploitation unless expressly permitted by applicable law.",
+      "redistribution": "restricted",
+      "redistribution_notes": "Same section restricts redistribution and publication without written permission, subject to applicable law.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "usgs-earthquakes",
+      "name": "USGS Earthquake Catalog API",
+      "provider": "U.S. Geological Survey",
+      "category": "Geoscience",
+      "summary": "Query cataloged earthquake events by time, location, and other parameters.",
+      "connected_sources": [
+        "U.S. Geological Survey"
+      ],
+      "available_data": [
+        "Event times",
+        "Coordinates",
+        "Magnitudes"
+      ],
+      "documentation_url": "https://earthquake.usgs.gov/fdsnws/event/1/",
+      "terms_url": null,
+      "authentication": "See public FDSN event query examples.",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-11-30",
+      "tags": []
+    },
+    {
+      "slug": "uniprot-rest",
+      "name": "UniProt REST API",
+      "provider": "UniProt Consortium (EMBL-EBI, SIB and PIR)",
+      "category": "Protein informatics",
+      "summary": "Searches protein sequence and annotation records and maps identifiers across databases.",
+      "connected_sources": [
+        "UniProtKB (Swiss-Prot and TrEMBL), UniRef and UniParc"
+      ],
+      "available_data": [
+        "Sequences, annotations, cross-references, clusters, archives and identifier mappings"
+      ],
+      "documentation_url": "https://www.uniprot.org/help/api",
+      "terms_url": "https://www.uniprot.org/help/license",
+      "authentication": "Public access with no key documented",
+      "pricing": "Public REST access is documented. REST pricing is unverified.",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": "Check the UniProt license for the exact REST records and any third-party material. Blanket clearance is unverified.",
+      "redistribution": "unverified",
+      "redistribution_notes": "Check the UniProt license for the exact REST records and any third-party material. Blanket clearance is unverified.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "world-bank-indicators",
+      "name": "World Bank Indicators API",
+      "provider": "World Bank",
+      "category": "Development economics",
+      "summary": "Query development indicators and their metadata by country and reporting period.",
+      "connected_sources": [
+        "World Bank"
+      ],
+      "available_data": [
+        "Indicator series",
+        "Country metadata",
+        "Indicator metadata"
+      ],
+      "documentation_url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/889392",
+      "terms_url": "https://data.worldbank.org/summary-terms-of-use",
+      "authentication": "The documentation states that an API key is not required.",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-11-30",
+      "tags": []
+    },
+    {
+      "slug": "arxiv-legacy-query",
+      "name": "arXiv legacy query API",
+      "provider": "Cornell University arXiv",
+      "category": "Scholarly literature",
+      "summary": "Searches and retrieves descriptive preprint records from the Atom query service.",
+      "connected_sources": [
+        "arXiv author submissions and metadata contributors"
+      ],
+      "available_data": [
+        "Titles, abstracts, authors, categories, identifiers, dates and links"
+      ],
+      "documentation_url": "https://info.arxiv.org/help/api/user-manual.html",
+      "terms_url": "https://info.arxiv.org/help/api/tou.html",
+      "authentication": "Public query examples use no key",
+      "pricing": "Keyless query examples are documented. A fee schedule is unverified.",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "restricted",
+      "commercial_use_notes": "Descriptive metadata are CC0. E-print rights depend on the submission license or permission.",
+      "redistribution": "restricted",
+      "redistribution_notes": "Metadata may be redistributed under CC0. E-print redistribution requires permission or a permitting license.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "heigit-ohsome",
+      "name": "ohsome API v2",
+      "provider": "HeiGIT",
+      "category": "Geospatial history",
+      "summary": "Analyze how OpenStreetMap coverage and editing changed over time or extract historical features.",
+      "connected_sources": [
+        "OpenStreetMap edit history"
+      ],
+      "available_data": [
+        "Historical feature and contributor statistics, contribution records and feature extractions"
+      ],
+      "documentation_url": "https://docs.ohsome.org/ohsome-api/stable/",
+      "terms_url": "https://account.heigit.org/info/tos",
+      "authentication": "API key required on every v2 request.",
+      "pricing": "Free quota; contact HeiGIT for more. Higher-quota rate unverified.",
+      "pricing_model": "free-quota",
+      "pricing_url": "https://docs.ohsome.org/ohsome-api/stable/migration_guide.html",
+      "commercial_use": "unverified",
+      "commercial_use_notes": "OSM data permits commercial use under ODbL. Hosted v2 service-specific commercial terms unverified.",
+      "redistribution": "unverified",
+      "redistribution_notes": "OSM attribution and ODbL obligations apply as appropriate; any additional hosted-service conditions are unverified.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "openfda",
+      "name": "openFDA API",
+      "provider": "U.S. Food and Drug Administration",
+      "category": "Public health regulation",
+      "summary": "Search public FDA records through separate food, drug, and device endpoints.",
+      "connected_sources": [
+        "U.S. Food and Drug Administration"
+      ],
+      "available_data": [
+        "Recall enforcement reports",
+        "Product labeling records",
+        "Adverse-event reports"
+      ],
+      "documentation_url": "https://open.fda.gov/apis/",
+      "terms_url": "https://open.fda.gov/terms/",
+      "authentication": "Check the official API key and quota guidance.",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-11-30",
+      "tags": []
+    },
+    {
+      "slug": "heigit-openrouteservice",
+      "name": "openrouteservice API",
+      "provider": "HeiGIT",
+      "category": "Routing and geospatial services",
+      "summary": "Calculate multimodal routes, reachable areas and travel matrices with hosted geospatial services.",
+      "connected_sources": [
+        "OpenStreetMap via the HeiGIT routing graph"
+      ],
+      "available_data": [
+        "Directions, isochrones, duration and distance matrices, and snapping. HeiGIT hosts separate geocoding and elevation services."
+      ],
+      "documentation_url": "https://api.openrouteservice.org/",
+      "terms_url": "https://account.heigit.org/info/tos",
+      "authentication": "Hosted API key via HeiGIT account.",
+      "pricing": "HeiGIT documents a free Standard key. Other hosted plan rates and commercial entitlements are unverified.",
+      "pricing_model": "free-quota",
+      "pricing_url": "https://account.heigit.org/info/plans",
+      "commercial_use": "unverified",
+      "commercial_use_notes": "Current hosted-plan commercial entitlement unverified. OSM source data permits commercial use under ODbL.",
+      "redistribution": "unverified",
+      "redistribution_notes": "Current hosted-output redistribution rights unverified; OSM-attribution and license obligations apply to relevant underlying data.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    }
+  ]
+}
