@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T18:20:12.745808+00:00",
-  "record_count": 65,
+  "generated_at": "2026-12-04T02:04:53.660896+00:00",
+  "record_count": 71,
   "profiles": [
     {
       "slug": "google-abusiveexperiencereport",
@@ -81,6 +81,31 @@
       "tags": []
     },
     {
+      "slug": "google-admob",
+      "name": "AdMob API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "accounts"
+      ],
+      "documentation_url": "https://developers.google.com/admob/api/",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-04",
+      "tags": []
+    },
+    {
       "slug": "google-addressvalidation",
       "name": "Address Validation API",
       "provider": "Google",
@@ -103,6 +128,35 @@
       "redistribution": "unverified",
       "redistribution_notes": null,
       "verified_on": "2026-12-01",
+      "tags": []
+    },
+    {
+      "slug": "google-admin",
+      "name": "Admin SDK API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "activities",
+        "channels",
+        "customerusagereports",
+        "entityusagereports",
+        "userusagereport"
+      ],
+      "documentation_url": "https://developers.google.com/workspace/admin/",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-02",
       "tags": []
     },
     {
@@ -235,6 +289,33 @@
       "tags": []
     },
     {
+      "slug": "gov-bc-ca-router",
+      "name": "BC Route Planner REST API",
+      "provider": "Government of British Columbia",
+      "category": "Routing",
+      "summary": "Government of British Columbia publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Government of British Columbia"
+      ],
+      "available_data": [
+        "distance",
+        "route",
+        "directions"
+      ],
+      "documentation_url": "https://raw.githubusercontent.com/bcgov/api-specs/master/router/router.json",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-04",
+      "tags": []
+    },
+    {
       "slug": "bea-regional",
       "name": "BEA Regional Data",
       "provider": "U.S. Bureau of Economic Analysis",
@@ -285,6 +366,36 @@
       "redistribution": "unverified",
       "redistribution_notes": null,
       "verified_on": "2026-11-30",
+      "tags": []
+    },
+    {
+      "slug": "google-blogger",
+      "name": "Blogger API",
+      "provider": "Google",
+      "category": "Publishing",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "bloguserinfos",
+        "blogs",
+        "comments",
+        "pageviews",
+        "pages",
+        "postuserinfos"
+      ],
+      "documentation_url": "https://developers.google.com/blogger/docs/3.0/getting_started",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-04",
       "tags": []
     },
     {
@@ -515,6 +626,31 @@
       "commercial_use_notes": "Terms allow integration into an application with material independent functionality. Stand-alone service resale is prohibited.",
       "redistribution": "restricted",
       "redistribution_notes": "Terms §§2.4 and 3.4–3.5 preserve rights the customer already has and subject external output use to the terms. Rights to distribute a specific output depend on input rights and applicable law.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "gov-bc-ca-open511",
+      "name": "DriveBC's Open511 API",
+      "provider": "Government of British Columbia",
+      "category": "Road conditions",
+      "summary": "Government of British Columbia publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Government of British Columbia"
+      ],
+      "available_data": [
+        "resources"
+      ],
+      "documentation_url": "https://raw.githubusercontent.com/bcgov/api-specs/master/open511/open511_OAS3.json",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
       "verified_on": "2026-12-02",
       "tags": []
     },
@@ -1560,6 +1696,31 @@
       "commercial_use_notes": "Check the UniProt license for the exact REST records and any third-party material. Blanket clearance is unverified.",
       "redistribution": "unverified",
       "redistribution_notes": "Check the UniProt license for the exact REST records and any third-party material. Blanket clearance is unverified.",
+      "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "gov-bc-ca-jobposting",
+      "name": "WorkBC Job Posting API",
+      "provider": "Government of British Columbia",
+      "category": "Employment",
+      "summary": "Government of British Columbia publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Government of British Columbia"
+      ],
+      "available_data": [
+        "Job Feed"
+      ],
+      "documentation_url": "https://raw.githubusercontent.com/bcgov/api-specs/master/jobposting/jobposting.json",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
       "verified_on": "2026-12-02",
       "tags": []
     },
