@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T02:04:53.660896+00:00",
-  "record_count": 71,
+  "generated_at": "2026-12-05T09:15:23.501995+00:00",
+  "record_count": 74,
   "profiles": [
     {
       "slug": "google-abusiveexperiencereport",
@@ -396,6 +396,61 @@
       "redistribution": "unverified",
       "redistribution_notes": null,
       "verified_on": "2026-12-04",
+      "tags": []
+    },
+    {
+      "slug": "google-books",
+      "name": "Books API",
+      "provider": "Google",
+      "category": "Libraries and publishing",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "bookshelves",
+        "cloudloading",
+        "dictionary",
+        "familysharing",
+        "layers",
+        "myconfig"
+      ],
+      "documentation_url": "https://books.googleapis.com/$discovery/rest?version=v1",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-05",
+      "tags": []
+    },
+    {
+      "slug": "google-businessprofileperformance",
+      "name": "Business Profile Performance API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "locations"
+      ],
+      "documentation_url": "https://developers.google.com/my-business/",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-05",
       "tags": []
     },
     {
@@ -1013,6 +1068,31 @@
       "redistribution": "unverified",
       "redistribution_notes": null,
       "verified_on": "2026-12-01",
+      "tags": []
+    },
+    {
+      "slug": "google-docs",
+      "name": "Google Docs API",
+      "provider": "Google",
+      "category": "Documents",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "documents"
+      ],
+      "documentation_url": "https://developers.google.com/workspace/docs/",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-05",
       "tags": []
     },
     {
