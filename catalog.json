@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T09:15:23.501995+00:00",
-  "record_count": 74,
+  "generated_at": "2026-12-06T08:58:45.422439+00:00",
+  "record_count": 77,
   "profiles": [
     {
       "slug": "google-abusiveexperiencereport",
@@ -558,6 +558,57 @@
       "tags": []
     },
     {
+      "slug": "google-documentai",
+      "name": "Cloud Document AI API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "operations",
+        "projects"
+      ],
+      "documentation_url": "https://cloud.google.com/document-ai/docs/",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-06",
+      "tags": []
+    },
+    {
+      "slug": "google-healthcare",
+      "name": "Cloud Healthcare API",
+      "provider": "Google",
+      "category": "Health data infrastructure",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "projects"
+      ],
+      "documentation_url": "https://cloud.google.com/healthcare",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-06",
+      "tags": []
+    },
+    {
       "slug": "us-epa-comptox-ctx",
       "name": "Computational Toxicology and Exposure (CTX) APIs",
       "provider": "U.S. Environmental Protection Agency",
@@ -987,6 +1038,31 @@
       "redistribution": "allowed",
       "redistribution_notes": "Fiscal Data licensing explicitly permits copying, adapting and redistributing the data.",
       "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "google-fitness",
+      "name": "Fitness API",
+      "provider": "Google",
+      "category": "Wellness",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "users"
+      ],
+      "documentation_url": "https://developers.google.com/fit/rest/v1/get-started",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-06",
       "tags": []
     },
     {
