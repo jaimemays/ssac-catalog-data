@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T08:58:45.422439+00:00",
-  "record_count": 77,
+  "generated_at": "2026-12-07T09:57:23.222315+00:00",
+  "record_count": 80,
   "profiles": [
     {
       "slug": "google-abusiveexperiencereport",
@@ -1227,6 +1227,32 @@
       "tags": []
     },
     {
+      "slug": "google-homegraph",
+      "name": "HomeGraph API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "agentusers",
+        "devices"
+      ],
+      "documentation_url": "https://homegraph.googleapis.com/$discovery/rest?version=v1",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-07",
+      "tags": []
+    },
+    {
       "slug": "nasa-jpl-horizons",
       "name": "JPL Horizons API",
       "provider": "NASA Jet Propulsion Laboratory, Solar System Dynamics",
@@ -1355,6 +1381,31 @@
       "redistribution": "unverified",
       "redistribution_notes": null,
       "verified_on": "2026-11-30",
+      "tags": []
+    },
+    {
+      "slug": "google-merchantapi",
+      "name": "Merchant API",
+      "provider": "Google",
+      "category": "Commerce",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "accounts"
+      ],
+      "documentation_url": "https://developers.google.com/merchant/api",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-07",
       "tags": []
     },
     {
@@ -1570,6 +1621,31 @@
       "redistribution": "restricted",
       "redistribution_notes": "Attribute OSM and meet the ODbL obligations relevant to database redistribution and derivative databases.",
       "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "google-pagespeedonline",
+      "name": "PageSpeed Insights API",
+      "provider": "Google",
+      "category": "Web publishing",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "pagespeedapi"
+      ],
+      "documentation_url": "https://developers.google.com/speed/docs/insights/v5/about",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-07",
       "tags": []
     },
     {
