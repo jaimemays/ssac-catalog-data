@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T09:57:23.222315+00:00",
-  "record_count": 80,
+  "generated_at": "2026-12-08T11:55:47.560339+00:00",
+  "record_count": 83,
   "profiles": [
     {
       "slug": "google-abusiveexperiencereport",
@@ -1172,6 +1172,35 @@
       "tags": []
     },
     {
+      "slug": "google-searchconsole",
+      "name": "Google Search Console API",
+      "provider": "Google",
+      "category": "Web publishing",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "searchanalytics",
+        "sitemaps",
+        "sites",
+        "urlinspection",
+        "urltestingtools"
+      ],
+      "documentation_url": "https://developers.google.com/webmaster-tools/about",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-08",
+      "tags": []
+    },
+    {
       "slug": "gov-bc-ca-gwells",
       "name": "Groundwater Wells, Aquifers and Registry API",
       "provider": "Government of British Columbia",
@@ -1649,6 +1678,31 @@
       "tags": []
     },
     {
+      "slug": "google-parallelstore",
+      "name": "Parallelstore API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "projects"
+      ],
+      "documentation_url": "https://cloud.google.com/parallelstore",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-08",
+      "tags": []
+    },
+    {
       "slug": "particle-cloud",
       "name": "Particle Cloud API",
       "provider": "Particle by Digi",
@@ -1671,6 +1725,31 @@
       "redistribution": "restricted",
       "redistribution_notes": "Terms restrict reselling or distributing platform access; general telemetry redistribution rights unverified.",
       "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "google-places",
+      "name": "Places API (New)",
+      "provider": "Google",
+      "category": "Geospatial services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "places"
+      ],
+      "documentation_url": "https://developers.google.com/maps/documentation/places/web-service",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-08",
       "tags": []
     },
     {
