@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T11:55:47.560339+00:00",
-  "record_count": 83,
+  "generated_at": "2026-12-09T12:57:42.831284+00:00",
+  "record_count": 86,
   "profiles": [
     {
       "slug": "google-abusiveexperiencereport",
@@ -1201,6 +1201,56 @@
       "tags": []
     },
     {
+      "slug": "google-sheets",
+      "name": "Google Sheets API",
+      "provider": "Google",
+      "category": "Spreadsheets",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "spreadsheets"
+      ],
+      "documentation_url": "https://developers.google.com/workspace/sheets/",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-09",
+      "tags": []
+    },
+    {
+      "slug": "google-slides",
+      "name": "Google Slides API",
+      "provider": "Google",
+      "category": "Presentations",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "presentations"
+      ],
+      "documentation_url": "https://developers.google.com/workspace/slides/",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-09",
+      "tags": []
+    },
+    {
       "slug": "gov-bc-ca-gwells",
       "name": "Groundwater Wells, Aquifers and Registry API",
       "provider": "Government of British Columbia",
@@ -1879,6 +1929,31 @@
       "redistribution": "unverified",
       "redistribution_notes": null,
       "verified_on": "2026-11-30",
+      "tags": []
+    },
+    {
+      "slug": "google-secretmanager",
+      "name": "Secret Manager API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "projects"
+      ],
+      "documentation_url": "https://cloud.google.com/secret-manager/",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-09",
       "tags": []
     },
     {
