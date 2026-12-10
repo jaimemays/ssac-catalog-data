@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T12:57:42.831284+00:00",
-  "record_count": 86,
+  "generated_at": "2026-12-10T15:28:42.261343+00:00",
+  "record_count": 89,
   "profiles": [
     {
       "slug": "google-abusiveexperiencereport",
@@ -1251,6 +1251,32 @@
       "tags": []
     },
     {
+      "slug": "google-tasks",
+      "name": "Google Tasks API",
+      "provider": "Google",
+      "category": "Productivity",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "tasklists",
+        "tasks"
+      ],
+      "documentation_url": "https://developers.google.com/workspace/tasks/",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-10",
+      "tags": []
+    },
+    {
       "slug": "gov-bc-ca-gwells",
       "name": "Groundwater Wells, Aquifers and Registry API",
       "provider": "Government of British Columbia",
@@ -1982,6 +2008,31 @@
       "tags": []
     },
     {
+      "slug": "google-smartdevicemanagement",
+      "name": "Smart Device Management API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "enterprises"
+      ],
+      "documentation_url": "https://developers.google.com/nest/device-access",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-10",
+      "tags": []
+    },
+    {
       "slug": "smithsonian-open-access",
       "name": "Smithsonian Open Access API",
       "provider": "Smithsonian Institution",
@@ -2135,6 +2186,36 @@
       "redistribution": "unverified",
       "redistribution_notes": null,
       "verified_on": "2026-11-30",
+      "tags": []
+    },
+    {
+      "slug": "google-youtube",
+      "name": "YouTube Data API v3",
+      "provider": "Google",
+      "category": "Media",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "abusereports",
+        "activities",
+        "captions",
+        "channelbanners",
+        "channelsections",
+        "channels"
+      ],
+      "documentation_url": "https://developers.google.com/youtube/",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-10",
       "tags": []
     },
     {
