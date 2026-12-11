@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T15:28:42.261343+00:00",
-  "record_count": 89,
+  "generated_at": "2026-12-11T16:34:11.819688+00:00",
+  "record_count": 90,
   "profiles": [
     {
       "slug": "google-abusiveexperiencereport",
@@ -2216,6 +2216,33 @@
       "redistribution": "unverified",
       "redistribution_notes": null,
       "verified_on": "2026-12-10",
+      "tags": []
+    },
+    {
+      "slug": "google-youtubereporting",
+      "name": "YouTube Reporting API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "jobs",
+        "media",
+        "reporttypes"
+      ],
+      "documentation_url": "https://developers.google.com/youtube/reporting/v1/reports/",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-11",
       "tags": []
     },
     {
