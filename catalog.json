@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T16:34:11.819688+00:00",
-  "record_count": 90,
+  "generated_at": "2026-12-12T15:40:52.723378+00:00",
+  "record_count": 91,
   "profiles": [
     {
       "slug": "google-abusiveexperiencereport",
@@ -52,6 +52,33 @@
       "redistribution": "unverified",
       "redistribution_notes": null,
       "verified_on": "2026-12-01",
+      "tags": []
+    },
+    {
+      "slug": "google-accessapproval",
+      "name": "Access Approval API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "folders",
+        "organizations",
+        "projects"
+      ],
+      "documentation_url": "https://cloud.google.com/assured-workloads/access-approval/docs",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-12",
       "tags": []
     },
     {
