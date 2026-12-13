@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T15:40:52.723378+00:00",
-  "record_count": 91,
+  "generated_at": "2026-12-13T14:32:50.084238+00:00",
+  "record_count": 92,
   "profiles": [
     {
       "slug": "google-abusiveexperiencereport",
@@ -79,6 +79,36 @@
       "redistribution": "unverified",
       "redistribution_notes": null,
       "verified_on": "2026-12-12",
+      "tags": []
+    },
+    {
+      "slug": "google-accesscontextmanager",
+      "name": "Access Context Manager API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "accesspolicies",
+        "folders",
+        "operations",
+        "organizations",
+        "permissions",
+        "projects"
+      ],
+      "documentation_url": "https://cloud.google.com/access-context-manager/docs/reference/rest/",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-13",
       "tags": []
     },
     {
