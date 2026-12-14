@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T14:32:50.084238+00:00",
-  "record_count": 92,
+  "generated_at": "2026-12-14T15:51:10.783930+00:00",
+  "record_count": 93,
   "profiles": [
     {
       "slug": "google-abusiveexperiencereport",
@@ -160,6 +160,31 @@
       "redistribution": "unverified",
       "redistribution_notes": null,
       "verified_on": "2026-12-04",
+      "tags": []
+    },
+    {
+      "slug": "google-adsense",
+      "name": "AdSense Management API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "accounts"
+      ],
+      "documentation_url": "https://developers.google.com/adsense/management/",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-14",
       "tags": []
     },
     {
