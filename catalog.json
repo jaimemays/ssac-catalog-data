@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T15:51:10.783930+00:00",
-  "record_count": 93,
+  "generated_at": "2026-12-15T20:26:47.556004+00:00",
+  "record_count": 94,
   "profiles": [
     {
       "slug": "google-abusiveexperiencereport",
@@ -185,6 +185,31 @@
       "redistribution": "unverified",
       "redistribution_notes": null,
       "verified_on": "2026-12-14",
+      "tags": []
+    },
+    {
+      "slug": "google-adsenseplatform",
+      "name": "AdSense Platform API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "platforms"
+      ],
+      "documentation_url": "https://developers.google.com/adsense/platforms/",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-15",
       "tags": []
     },
     {
