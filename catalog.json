@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T20:26:47.556004+00:00",
-  "record_count": 94,
+  "generated_at": "2026-12-16T12:33:27.082058+00:00",
+  "record_count": 95,
   "profiles": [
     {
       "slug": "google-abusiveexperiencereport",
@@ -264,6 +264,32 @@
       "redistribution": "unverified",
       "redistribution_notes": null,
       "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "google-advisorynotifications",
+      "name": "Advisory Notifications API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "organizations",
+        "projects"
+      ],
+      "documentation_url": "https://cloud.google.com/advisory-notifications",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-16",
       "tags": []
     },
     {
