@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T12:33:27.082058+00:00",
-  "record_count": 95,
+  "generated_at": "2026-12-17T07:24:08.108205+00:00",
+  "record_count": 96,
   "profiles": [
     {
       "slug": "google-abusiveexperiencereport",
@@ -290,6 +290,31 @@
       "redistribution": "unverified",
       "redistribution_notes": null,
       "verified_on": "2026-12-16",
+      "tags": []
+    },
+    {
+      "slug": "google-agenciesandbrands",
+      "name": "Agencies and Brands API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "agencies"
+      ],
+      "documentation_url": "https://developers.google.com/authorized-buyers/agencies-and-brands/get-started/start",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-17",
       "tags": []
     },
     {
