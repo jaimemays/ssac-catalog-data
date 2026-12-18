@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T07:24:08.108205+00:00",
-  "record_count": 96,
+  "generated_at": "2026-12-18T06:46:52.300536+00:00",
+  "record_count": 97,
   "profiles": [
     {
       "slug": "google-abusiveexperiencereport",
@@ -315,6 +315,31 @@
       "redistribution": "unverified",
       "redistribution_notes": null,
       "verified_on": "2026-12-17",
+      "tags": []
+    },
+    {
+      "slug": "google-agentidentity",
+      "name": "Agent Identity API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "projects"
+      ],
+      "documentation_url": "https://cloud.google.com/iam/docs/",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-18",
       "tags": []
     },
     {
