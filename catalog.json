@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T06:30:23.074941+00:00",
-  "record_count": 98,
+  "generated_at": "2026-12-20T06:38:04.987240+00:00",
+  "record_count": 99,
   "profiles": [
     {
       "slug": "google-abusiveexperiencereport",
@@ -365,6 +365,31 @@
       "redistribution": "unverified",
       "redistribution_notes": null,
       "verified_on": "2026-12-19",
+      "tags": []
+    },
+    {
+      "slug": "google-agentregistry",
+      "name": "Agent Registry API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "projects"
+      ],
+      "documentation_url": "https://agentregistry.googleapis.com/$discovery/rest?version=v1",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-20",
       "tags": []
     },
     {
