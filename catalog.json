@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T07:24:02.629696+00:00",
-  "record_count": 100,
+  "generated_at": "2026-12-22T07:38:22.205087+00:00",
+  "record_count": 101,
   "profiles": [
     {
       "slug": "google-abusiveexperiencereport",
@@ -418,6 +418,31 @@
       "redistribution": "unverified",
       "redistribution_notes": null,
       "verified_on": "2026-12-21",
+      "tags": []
+    },
+    {
+      "slug": "google-alloydb",
+      "name": "AlloyDB API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "projects"
+      ],
+      "documentation_url": "https://cloud.google.com/alloydb/",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-22",
       "tags": []
     },
     {
