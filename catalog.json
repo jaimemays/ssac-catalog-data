@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T07:38:22.205087+00:00",
-  "record_count": 101,
+  "generated_at": "2026-12-23T07:23:31.978465+00:00",
+  "record_count": 102,
   "profiles": [
     {
       "slug": "google-abusiveexperiencereport",
@@ -468,6 +468,32 @@
       "redistribution": "allowed",
       "redistribution_notes": "Allowed under CC BY 4.0 with attribution for covered predictions.",
       "verified_on": "2026-12-02",
+      "tags": []
+    },
+    {
+      "slug": "google-analyticshub",
+      "name": "Analytics Hub API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "organizations",
+        "projects"
+      ],
+      "documentation_url": "https://cloud.google.com/bigquery/docs/analytics-hub-introduction",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-23",
       "tags": []
     },
     {
