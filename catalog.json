@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T07:23:31.978465+00:00",
-  "record_count": 102,
+  "generated_at": "2026-12-24T07:31:26.349112+00:00",
+  "record_count": 103,
   "profiles": [
     {
       "slug": "google-abusiveexperiencereport",
@@ -494,6 +494,31 @@
       "redistribution": "unverified",
       "redistribution_notes": null,
       "verified_on": "2026-12-23",
+      "tags": []
+    },
+    {
+      "slug": "google-androiddeveloperidstatus",
+      "name": "Android Developer ID Status API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "packages"
+      ],
+      "documentation_url": "https://androiddeveloperidstatus.googleapis.com/$discovery/rest?version=v1",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-24",
       "tags": []
     },
     {
