@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T07:45:48.284935+00:00",
-  "record_count": 104,
+  "generated_at": "2026-12-26T07:24:37.380799+00:00",
+  "record_count": 105,
   "profiles": [
     {
       "slug": "google-abusiveexperiencereport",
@@ -1533,6 +1533,36 @@
       "redistribution": "unverified",
       "redistribution_notes": null,
       "verified_on": "2026-12-05",
+      "tags": []
+    },
+    {
+      "slug": "google-androidenterprise",
+      "name": "Google Play EMM API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "devices",
+        "enrollmenttokens",
+        "enterprises",
+        "entitlements",
+        "grouplicenses",
+        "grouplicenseusers"
+      ],
+      "documentation_url": "https://developers.google.com/android/work/play/emm-api",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-26",
       "tags": []
     },
     {
