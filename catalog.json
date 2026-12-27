@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T07:24:37.380799+00:00",
-  "record_count": 105,
+  "generated_at": "2026-12-27T07:24:55.700418+00:00",
+  "record_count": 106,
   "profiles": [
     {
       "slug": "google-abusiveexperiencereport",
@@ -546,6 +546,33 @@
       "redistribution": "unverified",
       "redistribution_notes": null,
       "verified_on": "2026-12-25",
+      "tags": []
+    },
+    {
+      "slug": "google-androidmanagement",
+      "name": "Android Management API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "enterprises",
+        "provisioninginfo",
+        "signupurls"
+      ],
+      "documentation_url": "https://developers.google.com/android/management",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-27",
       "tags": []
     },
     {
