@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T07:24:55.700418+00:00",
-  "record_count": 106,
+  "generated_at": "2026-12-28T08:21:05.295589+00:00",
+  "record_count": 107,
   "profiles": [
     {
       "slug": "google-abusiveexperiencereport",
@@ -1560,6 +1560,36 @@
       "redistribution": "unverified",
       "redistribution_notes": null,
       "verified_on": "2026-12-05",
+      "tags": []
+    },
+    {
+      "slug": "google-androidpublisher",
+      "name": "Google Play Android Developer API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "applications",
+        "apprecovery",
+        "appsigning",
+        "appstoreappsreview",
+        "appstorecatalog",
+        "edits"
+      ],
+      "documentation_url": "https://developers.google.com/android-publisher",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-28",
       "tags": []
     },
     {
