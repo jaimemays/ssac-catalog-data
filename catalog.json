@@ -1,8 +1,33 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T08:21:05.295589+00:00",
-  "record_count": 107,
+  "generated_at": "2026-12-29T08:27:35.545389+00:00",
+  "record_count": 108,
   "profiles": [
+    {
+      "slug": "google-apigateway",
+      "name": "API Gateway API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "projects"
+      ],
+      "documentation_url": "https://cloud.google.com/api-gateway/docs",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-29",
+      "tags": []
+    },
     {
       "slug": "google-abusiveexperiencereport",
       "name": "Abusive Experience Report API",
