@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T08:27:35.545389+00:00",
-  "record_count": 108,
+  "generated_at": "2026-12-30T08:02:04.703315+00:00",
+  "record_count": 109,
   "profiles": [
     {
       "slug": "google-apigateway",
@@ -598,6 +598,33 @@
       "redistribution": "unverified",
       "redistribution_notes": null,
       "verified_on": "2026-12-27",
+      "tags": []
+    },
+    {
+      "slug": "google-apigee",
+      "name": "Apigee API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "hybrid",
+        "organizations",
+        "projects"
+      ],
+      "documentation_url": "https://cloud.google.com/apigee-api-management/",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-30",
       "tags": []
     },
     {
