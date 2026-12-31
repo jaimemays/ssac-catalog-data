@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T08:02:04.703315+00:00",
-  "record_count": 109,
+  "generated_at": "2026-12-31T08:01:57.465963+00:00",
+  "record_count": 110,
   "profiles": [
     {
       "slug": "google-apigateway",
@@ -26,6 +26,31 @@
       "redistribution": "unverified",
       "redistribution_notes": null,
       "verified_on": "2026-12-29",
+      "tags": []
+    },
+    {
+      "slug": "google-apihub",
+      "name": "API hub API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "projects"
+      ],
+      "documentation_url": "https://cloud.google.com/apigee/docs/api-hub/what-is-api-hub",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2026-12-31",
       "tags": []
     },
     {
