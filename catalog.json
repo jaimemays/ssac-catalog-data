@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T08:01:57.465963+00:00",
-  "record_count": 110,
+  "generated_at": "2027-01-01T08:33:59.108062+00:00",
+  "record_count": 111,
   "profiles": [
     {
       "slug": "google-apigateway",
@@ -26,6 +26,33 @@
       "redistribution": "unverified",
       "redistribution_notes": null,
       "verified_on": "2026-12-29",
+      "tags": []
+    },
+    {
+      "slug": "google-apikeys",
+      "name": "API Keys API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "keys",
+        "operations",
+        "projects"
+      ],
+      "documentation_url": "https://cloud.google.com/api-keys/docs",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2027-01-01",
       "tags": []
     },
     {
