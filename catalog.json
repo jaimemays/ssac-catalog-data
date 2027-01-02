@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T08:33:59.108062+00:00",
-  "record_count": 111,
+  "generated_at": "2027-01-02T07:52:39.852593+00:00",
+  "record_count": 112,
   "profiles": [
     {
       "slug": "google-apigateway",
@@ -677,6 +677,32 @@
       "redistribution": "unverified",
       "redistribution_notes": null,
       "verified_on": "2026-12-30",
+      "tags": []
+    },
+    {
+      "slug": "google-appengine",
+      "name": "App Engine Admin API",
+      "provider": "Google",
+      "category": "Developer services",
+      "summary": "Google publishes a machine-readable specification for this API.",
+      "connected_sources": [
+        "Google"
+      ],
+      "available_data": [
+        "apps",
+        "projects"
+      ],
+      "documentation_url": "https://cloud.google.com/appengine/docs/admin-api/",
+      "terms_url": null,
+      "authentication": "unverified",
+      "pricing": "unverified",
+      "pricing_model": "unverified",
+      "pricing_url": null,
+      "commercial_use": "unverified",
+      "commercial_use_notes": null,
+      "redistribution": "unverified",
+      "redistribution_notes": null,
+      "verified_on": "2027-01-02",
       "tags": []
     },
     {
